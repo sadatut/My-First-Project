@@ -3,14 +3,15 @@
 
 QUESTIONS = [
     {
-        "question": "What is the capital of Japan?",
+        "question": "What is the capital of Somalia?",
         "choices": {
             "A": "Seoul",
             "B": "Tokyo",
             "C": "Beijing",
             "D": "Bangkok",
+            "E": "Mogadishu"
         },
-        "answer": "B",
+        "answer": "E",
     },
     {
         "question": "Which planet is the largest in our solar system?",
@@ -43,14 +44,15 @@ QUESTIONS = [
         "answer": "D",
     },
     {
-        "question": "Which Python type stores information as key-value pairs?",
+        "question": "What are the three main branches of Pure Mathematics?" 
+        ?",
         "choices": {
-            "A": "list",
-            "B": "string",
-            "C": "dictionary",
-            "D": "integer",
+            "A": "Algebra, Analysis, and Geometry/Topology",
+            "B": "String Theory,Calculus and Linear Algebra",
+            "C": "Potential Theory,Mirror Symmetry,Stochastic Analysis",
+            "D": "Mathematical Optimization, Operator Theory, Lattice Theory",
         },
-        "answer": "C",
+        "answer": "A",
     },
 ]
 
