@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>My First Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="quiz-card">
+      <p class="eyebrow">MY FIRST PROJECT</p>
+      <h1>Quiz time</h1>
+      <section id="welcome" aria-labelledby="welcome-title">
+        <h2 id="welcome-title">Ready to test your knowledge?</h2>
+        <p>Five questions. Pick an answer and see how you do.</p>
+        <button id="start-button" class="primary-button" type="button">Start quiz</button>
+      </section>
+      <section id="game" aria-live="polite" hidden>
+        <p id="progress" class="progress"></p>
+        <h2 id="question" tabindex="-1"></h2>
+        <form id="answer-form">
+          <fieldset id="choices" class="choices">
+            <legend class="visually-hidden">Choose one answer</legend>
+          </fieldset>
+          <p id="feedback" class="feedback" role="status"></p>
+          <button id="check-button" class="primary-button" type="submit">Check answer</button>
+        </form>
+        <button id="next-button" class="primary-button" type="button" hidden>Next question</button>
+      </section>
+      <section id="result" aria-live="polite" hidden>
+        <h2>Quiz complete!</h2>
+        <p id="final-score" class="final-score"></p>
+        <button id="play-again-button" class="primary-button" type="button">Play again</button>
+      </section>
+      <p id="load-error" class="feedback error" role="alert" hidden>
+        The quiz couldn't load. Refresh the page to try again.
+      </p>
+    </main>
+  </body>
+</html>
