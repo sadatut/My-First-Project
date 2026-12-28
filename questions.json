@@ -1,0 +1,53 @@
+[
+  {
+    "question": "What is the capital of Somalia?",
+    "choices": {
+      "A": "Seoul",
+      "B": "Tokyo",
+      "C": "Beijing",
+      "D": "Bangkok",
+      "E": "Mogadishu"
+    },
+    "answer": "E"
+  },
+  {
+    "question": "Which planet is the largest in our solar system?",
+    "choices": {
+      "A": "Earth",
+      "B": "Mars",
+      "C": "Jupiter",
+      "D": "Venus"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "How many sides does a hexagon have?",
+    "choices": {
+      "A": "Five",
+      "B": "Six",
+      "C": "Seven",
+      "D": "Eight"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which ocean is the largest?",
+    "choices": {
+      "A": "Atlantic Ocean",
+      "B": "Indian Ocean",
+      "C": "Arctic Ocean",
+      "D": "Pacific Ocean"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "What are the three main branches of pure mathematics?",
+    "choices": {
+      "A": "Algebra, Analysis, and Geometry/Topology",
+      "B": "String Theory, Calculus, and Linear Algebra",
+      "C": "Potential Theory, Mirror Symmetry, and Stochastic Analysis",
+      "D": "Mathematical Optimization, Operator Theory, and Lattice Theory"
+    },
+    "answer": "A"
+  }
+]

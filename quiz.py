@@ -1,76 +1,33 @@
 """A small multiple-choice quiz for practicing Python."""
 
+import json
+from pathlib import Path
 
-QUESTIONS = [
-    {
-        "question": "What is the capital of Japan?",
-        "choices": {
-            "A": "Seoul",
-            "B": "Tokyo",
-            "C": "Beijing",
-            "D": "Bangkok",
-        },
-        "answer": "B",
-    },
-    {
-        "question": "Which planet is the largest in our solar system?",
-        "choices": {
-            "A": "Earth",
-            "B": "Mars",
-            "C": "Jupiter",
-            "D": "Venus",
-        },
-        "answer": "C",
-    },
-    {
-        "question": "How many sides does a hexagon have?",
-        "choices": {
-            "A": "Five",
-            "B": "Six",
-            "C": "Seven",
-            "D": "Eight",
-        },
-        "answer": "B",
-    },
-    {
-        "question": "Which ocean is the largest?",
-        "choices": {
-            "A": "Atlantic Ocean",
-            "B": "Indian Ocean",
-            "C": "Arctic Ocean",
-            "D": "Pacific Ocean",
-        },
-        "answer": "D",
-    },
-    {
-        "question": "Which Python type stores information as key-value pairs?",
-        "choices": {
-            "A": "list",
-            "B": "string",
-            "C": "dictionary",
-            "D": "integer",
-        },
-        "answer": "C",
-    },
-]
+
+with Path(__file__).with_name("questions.json").open(encoding="utf-8") as file:
+    QUESTIONS = json.load(file)
 
 
 def run_quiz():
     """Ask each question and return the number of correct answers."""
     score = 0
     print("Welcome to the Python Quiz!")
-    print("Choose A, B, C, or D for each question.\n")
+    print("Choose one of the listed letters for each question.\n")
 
     for number, question in enumerate(QUESTIONS, start=1):
         print(f"Question {number}: {question['question']}")
         for letter, choice in question["choices"].items():
             print(f"  {letter}. {choice}")
+        answer_letters = list(question["choices"])
+        valid_answers = ", ".join(answer_letters)
+        if len(answer_letters) > 1:
+            valid_answers = f"{', '.join(answer_letters[:-1])}, or {answer_letters[-1]}"
 
         while True:
             answer = input("Your answer: ").strip().upper()
             if answer in question["choices"]:
                 break
-            print("Please enter A, B, C, or D.")
+            print(f"Please enter {valid_answers}.")
 
         if answer == question["answer"]:
             print("Correct!\n")

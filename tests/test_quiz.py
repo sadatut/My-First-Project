@@ -29,7 +29,15 @@ class RunQuizTests(unittest.TestCase):
         score, output = self.run_with_answers(answers)
 
         self.assertEqual(score, len(QUESTIONS))
-        self.assertIn("Please enter A, B, C, or D.", output)
+        self.assertIn("Please enter A, B, C, D, or E.", output)
+
+    def test_five_choice_question_accepts_answer_e(self):
+        answers = ["E"]
+        answers.extend(question["answer"] for question in QUESTIONS[1:])
+
+        score, _ = self.run_with_answers(answers)
+
+        self.assertEqual(score, len(QUESTIONS))
 
     def test_wrong_answer_shows_correct_choice(self):
         wrong_answer = next(
